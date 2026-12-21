@@ -1,5 +1,8 @@
 # OpenWorldRecursiveViabilityLib: machine-checked open-world recursive viability
 
+**Looking for the data and results?** Start with the [empirical research index](EMPIRICAL_INDEX.md).
+It links the studies, scripts, results and original data sources across the research repositories.
+
 A Lean 4 + Mathlib library (Lake package `OpenWorldRecursiveViabilityLib`, import root
 `OpenWorldRecursiveViability`, namespace `OWRV`). Its framework is Open-World Recursive Viability (OWRV): what an
 agent must do to stay viable when it does not know which world it is in and the world can change. The five-organ
