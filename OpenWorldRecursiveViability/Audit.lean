@@ -1,3 +1,11 @@
+import OpenWorldRecursiveViability.Cybernetics.IntegratedShip
+import OpenWorldRecursiveViability.Cybernetics.LongRunViablePolicy
+import OpenWorldRecursiveViability.Cybernetics.GenerativeSeed
+import OpenWorldRecursiveViability.ROIE.ExternalizedLedger
+import OpenWorldRecursiveViability.World.MarketMicrostructure
+import OpenWorldRecursiveViability.World.MarketDynamics
+import OpenWorldRecursiveViability.World.FundCapitalCycle
+import OpenWorldRecursiveViability.World.DecentralizedFund
 import OpenWorldRecursiveViability.Architectures.FiveOrgan.Memory
 import OpenWorldRecursiveViability.Architectures.FiveOrgan.Watcher
 import OpenWorldRecursiveViability.Architectures.FiveOrgan.Brake
@@ -3787,3 +3795,58 @@ open OWRV
 #print axioms OWRV.MarkovGameViabilityBridge.isStateDepMDPKernel_detMDPKernel
 #print axioms OWRV.MarkovGameViabilityBridge.kern_implies_blackwell_cesaro_safety_one
 #print axioms OWRV.MarkovGameViabilityBridge.shapley_saddle_zero_duality_gap
+#print axioms RDS.DynamicAllocation.trajectory_stays_viable
+#print axioms RDS.DynamicAllocation.feedbackPolicy_best
+#print axioms OWRV.IntegratedShip.inspected_watcher_gain
+#print axioms OWRV.IntegratedShip.represented_candidate_survives_inspection
+#print axioms OWRV.IntegratedShip.step_installs_reflexive_revision
+#print axioms OWRV.IntegratedShip.feedback_policy_safe_forever
+#print axioms OWRV.IntegratedShip.feedback_policy_chooses_best_viability_preserving_decision
+#print axioms OWRV.IntegratedShip.forecast_covers_admissible_storm
+#print axioms OWRV.IntegratedShip.forecast_reserve_is_conservative
+#print axioms OWRV.DiscountedRobust.optimalValue_fixed
+#print axioms OWRV.DiscountedRobust.value_iteration_converges
+#print axioms OWRV.LongRunViability.policy_preserves_kernel
+#print axioms OWRV.LongRunViability.policy_safe_at_every_step
+#print axioms OWRV.LongRunViability.lifetime_minimax
+#print axioms OWRV.GenerativeSeed.step_material_is_realized
+#print axioms OWRV.GenerativeSeed.selected_step_safe
+#print axioms OWRV.ExternalizedLedger.recordClaim_appends_history
+#print axioms OWRV.ExternalizedLedger.recordClaim_increments_history
+#print axioms OWRV.ExternalizedLedger.recordClaim_is_current
+#print axioms OWRV.ExternalizedLedger.reviseSchema_increments_version
+#print axioms OWRV.ExternalizedLedger.reviseSchema_preserves_history
+#print axioms OWRV.ExternalizedLedger.schema_revision_requires_reconsideration
+#print axioms OWRV.MarketMicrostructure.executableLiquidationValue_le_marked
+#print axioms OWRV.MarketMicrostructure.offline_has_no_immediate_liquidation
+#print axioms OWRV.MarketMicrostructure.buy_order_moves_mark_up
+#print axioms OWRV.MarketMicrostructure.sell_order_moves_mark_down
+#print axioms OWRV.MarketMicrostructure.robust_safety_covers_admissible
+#print axioms OWRV.MarketMicrostructure.example_executable_reserve_fails
+#print axioms OWRV.MarketDynamics.execution_conserves_cash_plus_funding
+#print axioms OWRV.MarketDynamics.executeOrder_preserves_nonnegative_cash_and_room
+#print axioms OWRV.MarketDynamics.feedbackPolicy_preserves_forecasted_viability
+#print axioms OWRV.MarketDynamics.feedbackPolicy_best_value
+#print axioms OWRV.MarketDynamics.feedbackPolicy_preserves_actual_viability
+#print axioms OWRV.MarketDynamics.feedbackPolicy_next_state_safe
+#print axioms OWRV.MarketDynamics.feedback_trajectory_stays_viable
+#print axioms OWRV.MarketDynamics.feedback_trajectory_stays_safe
+#print axioms OWRV.FundCapitalCycle.investor_capital_is_nonnegative
+#print axioms OWRV.FundCapitalCycle.cash_cycle_identity
+#print axioms OWRV.FundCapitalCycle.capacity_cycle_identity
+#print axioms OWRV.FundCapitalCycle.riskBudget_mono_liquidity
+#print axioms OWRV.FundCapitalCycle.riskRequirement_remains_affordable
+#print axioms OWRV.FundCapitalCycle.feedbackPolicy_preserves_forecasted_viability
+#print axioms OWRV.FundCapitalCycle.feedbackPolicy_preserves_actual_viability
+#print axioms OWRV.FundCapitalCycle.feedback_trajectory_stays_safe
+#print axioms OWRV.DecentralizedFund.yesWeight_unanimous
+#print axioms OWRV.DecentralizedFund.funded_plan_costs_fit_reserve
+#print axioms OWRV.DecentralizedFund.breakEven_plan_treasury_nondecreasing
+#print axioms OWRV.DecentralizedFund.actual_event_treasury_nondecreasing
+#print axioms OWRV.DecentralizedFund.reserveHeadroom_mono
+#print axioms OWRV.DecentralizedFund.feedbackPolicy_preserves_actual_viability
+#print axioms OWRV.DecentralizedFund.feedbackPolicy_best_value
+#print axioms OWRV.DecentralizedFund.feedbackPolicy_drawdown_within_headroom
+#print axioms OWRV.DecentralizedFund.feedbackPolicy_actual_drawdown_within_headroom
+#print axioms OWRV.DecentralizedFund.feedback_trajectory_stays_safe
+#print axioms OWRV.DecentralizedFund.feedback_trajectory_reserve_above_floor

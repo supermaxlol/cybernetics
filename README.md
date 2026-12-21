@@ -12,6 +12,75 @@ spotlight (limited attention), and how these combine. A second half asks when a 
 macro-level model can stand in for a fine, micro-level one (the cross-scale map φ), and gives
 statistical tests of that, with their error rates proved.
 
+**Methodological foundation:** [`ROIE_FOUNDATIONS.md`](ROIE_FOUNDATIONS.md) sets out Reflexive
+Ontology and Institutional Evolution (ROIE). The Lean foundation separates material conditions,
+evidence, recognition, legitimacy, and plural ontology versions. A first recursive model now puts
+ontology and recognition-rule revisions inside the state transition:
+[`OpenWorldRecursiveViability/ROIE/ReflexiveDynamics.lean`](OpenWorldRecursiveViability/ROIE/ReflexiveDynamics.lean).
+It formalizes approval-gated revision, version coherence, and the path from current recognized
+statuses to actions and from actions to new material conditions and evidence. The stronger
+[`SelfModelRevision.lean`](OpenWorldRecursiveViability/ROIE/SelfModelRevision.lean) puts the active
+executable theory itself in the evolving state: its ontology, recognition schemas, interpretation,
+action, claim-update, and predicted transition functions can all be replaced through governance.
+[`EndogenousModelSystem.lean`](OpenWorldRecursiveViability/ROIE/EndogenousModelSystem.lean) then
+separates the internal model from the physical environment. The model chooses an action and predicts
+what will happen; the environment produces the actual outcome and observation; the prediction gap
+can inform a revision proposal. A toy proof shows a discrepancy triggering approval, a changed
+model, and a corrected prediction on the next step
+([`EndogenousModelSystemExample.lean`](OpenWorldRecursiveViability/ROIE/EndogenousModelSystemExample.lean)).
+[`JointStateRecursion.lean`](OpenWorldRecursiveViability/ROIE/JointStateRecursion.lean) formalizes the
+next correction: meanings, recognition, actions, predictions, and revisions are evaluated from the
+complete joint state, and each step returns a complete next state. This removes a built-in
+assumption that other components remain fixed while one changes. It allows cross-effects; any claim
+that a particular variable causally affects another still needs a specified influence condition and
+evidence for the target system.
+[`ReflexiveOntologyMachine.lean`](OpenWorldRecursiveViability/ROIE/ReflexiveOntologyMachine.lean)
+puts the active ontology and model code inside that joint state. The current model interprets the
+whole state; prediction and actual realization produce whole next states; revision uses both and
+installs the new ontology/model while retaining the material outcome from actual realization. The
+interpreter and revision interface remain fixed at this formal level. An application-specific
+invariant must be derived. [`ReflexiveOntologyMachineExample.lean`](OpenWorldRecursiveViability/ROIE/ReflexiveOntologyMachineExample.lean)
+shows a prediction error revising both ontology and model, changing meaning, recognition, and action,
+then correctly predicting the next outcome. Its finite-state invariant proves that the toy system
+keeps at least four reserve units forever; a substantive invariant for a real application remains
+to be derived.
+[`RevisionCertificates.lean`](OpenWorldRecursiveViability/ROIE/RevisionCertificates.lean) separates
+the environment's arrival condition from the proof that a revised model protects the realized
+state. Its [worked example](OpenWorldRecursiveViability/ROIE/RevisionCertificatesExample.lean)
+proves safety through a new model and ontology version every period when resource income covers the
+growing requirement.
+[`ViabilityBridge.lean`](OpenWorldRecursiveViability/ROIE/ViabilityBridge.lean) reuses
+`GenerativeSelf.sim_sound` to show conditional transfer from model to physical environment: the
+model's safe set must imply actual safety, and every allowed real successor must be covered by the
+model. Approval does not supply this certificate. For repeated revisions, an inductive invariant
+implies indefinite safety. The finite toy example has one; constructing a robust invariant for a
+substantive application remains open. The existing probabilistic OWRV infinite-survival theorem is not yet coupled to this
+revision process. The
+[ROIE-specific axiom audit](OpenWorldRecursiveViability/ROIE/Audit.lean) covers the foundation and
+the dynamic theorems, including illustrative models in
+[`OpenWorldRecursiveViability/ROIE/CattleExample.lean`](OpenWorldRecursiveViability/ROIE/CattleExample.lean).
+These examples demonstrate formal feedback mechanisms; they are not empirical evidence about real
+markets or institutions. Declaration-by-declaration axiom results are recorded in
+[`outputs/roie_foundations/VERIFICATION.md`](../../outputs/roie_foundations/VERIFICATION.md). The
+ROIE audit is not yet part of the repository-wide release audit or CI.
+
+**The long-run “seed” rule:** [`Cybernetics/GenerativeSeed.lean`](OpenWorldRecursiveViability/Cybernetics/GenerativeSeed.lean)
+now represents each state as a current configuration plus inherited work/history. It separates the
+forecast from the actual outcome, revises from prediction versus realization, updates the inherited
+record from that event, and preserves the material result that actually occurred. The application
+must specify and prove that the inherited record keeps every distinction needed for future choices.
+[`Cybernetics/LongRunViablePolicy.lean`](OpenWorldRecursiveViability/Cybernetics/LongRunViablePolicy.lean)
+joins that recursive model to the viability kernel and the discounted minimax policy developed in
+the ROIE scenario work. In a finite state/action/outcome model, it proves that one stationary policy
+minimizes worst-case discounted lifetime cost while restricting every decision to those that
+preserve indefinite modeled safety. Replacing cost with negative reward gives the corresponding
+guaranteed long-run return objective. Different inherited states and outcomes produce different
+branches; the state-feedback rule is reapplied at each branch. The theorem is not yet instantiated
+for the real-valued `IntegratedShip` or market states. A finite abstraction or an infinite-state
+Bellman proof is still needed, as are real-world checks of transitions, rewards, and disturbances.
+The action menu must include hold, maintenance, upgrade, and rollback choices if the policy is
+expected to compare them.
+
 **3,473 axiom-audit entries, 0 `sorryAx`, axioms used: only `propext`, `Classical.choice`, `Quot.sound`**
 (see `AXIOM_AUDIT.txt`, produced by `#print axioms` on every
 declaration listed in `OpenWorldRecursiveViability/Audit.lean`;
