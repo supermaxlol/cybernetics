@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import OpenWorldRecursiveViability.World.FundCapitalCycle
 
 /-! Selected axiom audit for the adaptive fund capital cycle. -/

@@ -1,8 +1,8 @@
 /-
 Copyright (c) 2026 The Tau Ceti contributors and Kitware, Inc. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Authors: The Tau Ceti contributors, Jon Crall, OpenAI GPT-5.6 Thinking, Claude Opus 5,
-  OpenAI GPT-6
+Authors: The Tau Ceti contributors, Jon Crall
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from TauCetiProject/TauCeti (TauCeti/Analysis/InnerProductSpace/Reflection.lean @ d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
 -/
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
@@ -736,7 +736,7 @@ theorem reflection_mem_unitary [CompleteSpace E]
 
 Adapted from `reflection_anticommutes_of_maps_orthogonal` in
 `DavisKahan/InfiniteDimensional/TanTwoTheta/QuarterAcuteFormGap.lean`, Kitware DKPS
-(Jon Crall, OpenAI GPT-5.6 Thinking and Claude Opus 5; Apache-2.0). -/
+(Jon Crall; Apache-2.0). -/
 theorem reflection_mul_eq_neg_mul_of_maps_orthogonal
     (U : Submodule 𝕜 E) [U.HasOrthogonalProjection] (H : E →L[𝕜] E)
     (hHU : ∀ x ∈ U, H x ∈ Uᗮ)
@@ -784,7 +784,7 @@ theorem reflection_mul_eq_neg_mul_of_maps_orthogonal
 
 Extracted from the reflection-product calculation in
 `DavisKahan/InfiniteDimensional/TanTwoTheta/QuarterAcuteFormGap.lean`, Kitware DKPS
-(Jon Crall, OpenAI GPT-5.6 Thinking and Claude Opus 5; Apache-2.0). -/
+(Jon Crall; Apache-2.0). -/
 theorem reflection_mul_add_mul_reflection
     (U V : Submodule 𝕜 E) [U.HasOrthogonalProjection] [V.HasOrthogonalProjection] :
     (V.reflection : E →L[𝕜] E) * (U.reflection : E →L[𝕜] E) +

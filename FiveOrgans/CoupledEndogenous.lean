@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic

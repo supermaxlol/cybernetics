@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import OpenWorldRecursiveViability.Architectures.FiveOrgan.BrakeDelayEdge
 import OpenWorldRecursiveViability.Architectures.FiveOrgan.BrakeDelayUnstable
 import Mathlib.Analysis.Normed.Algebra.GelfandFormula

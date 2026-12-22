@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import OpenWorldRecursiveViability.ROIE.CattleExample
 import OpenWorldRecursiveViability.ROIE.SelfModelRevisionExample
 import OpenWorldRecursiveViability.ROIE.ViabilityBridge

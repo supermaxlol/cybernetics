@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import OpenWorldRecursiveViability.Architectures.FiveOrgan.BrakeDelayD
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Analysis.SpecificLimits.Basic

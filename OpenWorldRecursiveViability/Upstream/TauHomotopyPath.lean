@@ -2,6 +2,7 @@
 Copyright (c) 2026 Lean FRO, LLC. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Kim Morrison
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from TauCetiProject/TauCeti (TauCeti/Topology/Homotopy/Path.lean @ d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
 -/
 import Mathlib.Topology.Subpath

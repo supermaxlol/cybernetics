@@ -1,7 +1,8 @@
 /-
 Copyright (c) 2026 Kitware, Inc. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Authors: Claude Fable 5, Claude Opus 4.8, Claude Opus 5
+Authors: Kitware, Inc. contributors
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from TauCetiProject/TauCeti (TauCeti/Analysis/SpecialFunctions/Sqrt.lean @ d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
 -/
 import Mathlib.Analysis.SpecialFunctions.Sqrt

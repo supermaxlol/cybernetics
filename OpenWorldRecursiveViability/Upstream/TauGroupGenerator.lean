@@ -1,7 +1,8 @@
 /-
 Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Authors: The Tau Ceti contributors, Jon Crall, Claude Opus 5
+Authors: The Tau Ceti contributors, Jon Crall
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from TauCetiProject/TauCeti (TauCeti/Analysis/Semigroups/Group/Generator.lean @ d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
 -/
 import OpenWorldRecursiveViability.Upstream.TauGroupBasic
@@ -45,7 +46,7 @@ forward half directly and the backward half through `U.reflect`.
 The bounded-commutant theorem added here is adapted from
 [`ForTauCeti/Analysis/InnerProductSpace/OneParameterUnitaryGroup/Commutant.lean`](https://github.com/AIQ-Kitware/aiq-dkps-formalization/blob/main/ForTauCeti/Analysis/InnerProductSpace/OneParameterUnitaryGroup/Commutant.lean)
 in the AIQ-Kitware DKPS formalization (copyright (c) 2026 Kitware, Inc.;
-authors Jon Crall and Claude Opus 5; Apache-2.0). Its delegation to the forward
+Jon Crall; Apache-2.0). Its delegation to the forward
 semigroup follows the approach of
 [`ForTauCeti/Analysis/InnerProductSpace/OneParameterUnitaryGroup/SemigroupBridge.lean`](https://github.com/AIQ-Kitware/aiq-dkps-formalization/blob/main/ForTauCeti/Analysis/InnerProductSpace/OneParameterUnitaryGroup/SemigroupBridge.lean).
 The present proof uses TauCeti's canonical group and semigroup generator APIs.

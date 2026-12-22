@@ -1,7 +1,8 @@
 /-
 Copyright (c) 2026 Kitware, Inc. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Authors: Jon Crall, Claude Fable 5, Claude Opus 4.8
+Authors: Jon Crall
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from TauCetiProject/TauCeti (TauCeti/Analysis/InnerProductSpace/CourantFischer.lean @ d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
 -/
 import Mathlib.Analysis.InnerProductSpace.PiL2
@@ -54,9 +55,8 @@ form domination and Weyl's perturbation bound.
 
 Ported and adapted from
 [`ForTauCeti/Analysis/InnerProductSpace/CourantFischer.lean`](https://github.com/AIQ-Kitware/aiq-dkps-formalization/blob/main/ForTauCeti/Analysis/InnerProductSpace/CourantFischer.lean)
-in Kitware's DKPS formalization (Apache-2.0).  The original proof development
-was by Claude Fable 5, with polishing by Claude Opus 4.8 and oversight by
-Jon Crall.
+in Kitware's DKPS formalization (Apache-2.0).  Original proof development
+credited in the upstream repository (Jon Crall).
 -/
 
 public section

@@ -2,6 +2,7 @@
 Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from TauCetiProject/TauCeti (TauCeti/Analysis/Convex/Intrinsic.lean @ d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
 -/
 import Mathlib.Analysis.Convex.GaugeRescale
@@ -71,7 +72,7 @@ argument, and the relative-frontier nowhere-density and local-membership lemmas,
 `Mei/Analysis/Convex/Intrinsic.lean` in
 [yuma-mizuno-lean/Mei](https://github.com/yuma-mizuno-lean/Mei), commit
 `a79c57178cc83666fc244ca6e6eeaa722e9b8bc7` (Apache 2.0).
-Original copyright (c) 2026 Mei contributors; original author: Codex.
+Original copyright (c) 2026 Mei contributors.
 -/
 
 public section

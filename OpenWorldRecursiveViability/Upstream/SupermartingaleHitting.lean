@@ -1,6 +1,7 @@
 /-
 Copyright (c) 2026 The PaperLib contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from google-deepmind/formal-papers (PaperLib/Probability/Martingale/SupermartingaleHitting.lean @ 4573418837ba257bb7b870b5536c64527b803642).
 -/
 

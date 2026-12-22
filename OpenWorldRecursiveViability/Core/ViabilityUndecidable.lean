@@ -1,4 +1,9 @@
 /-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
+/-
 # ViabilityUndecidable: where prediction of viability is impossible, and where it is not
 
 A discrete system is a step map, a failure set and a start state. It is *viable* when its trajectory never

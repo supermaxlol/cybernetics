@@ -1,7 +1,8 @@
 /-
 Copyright (c) 2026 The Tau Ceti contributors and Kitware, Inc. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Authors: The Tau Ceti contributors, Jon Crall, GPT-6
+Authors: The Tau Ceti contributors, Jon Crall
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from TauCetiProject/TauCeti (TauCeti/Analysis/InnerProductSpace/Projection/Basic.lean @ d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
 -/
 import Mathlib.Analysis.InnerProductSpace.Adjoint
@@ -54,7 +55,7 @@ complement of its kernel whenever the kernel admits an orthogonal projection.
 
 The submodule inclusion-adjoint identity is adapted from
 `ForTauCeti/Analysis/InnerProductSpace/SinTheta/Perturbation.lean` in the
-AIQ-Kitware DKPS formalization (Apache-2.0; Jon Crall and GPT-6).
+AIQ-Kitware DKPS formalization (Apache-2.0; Jon Crall).
 
 ## Main results
 

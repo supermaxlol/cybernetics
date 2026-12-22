@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import OpenWorldRecursiveViability.Cybernetics.IntegratedShip
 
 #print axioms RDS.DynamicAllocation.trajectory_stays_viable

@@ -1,6 +1,7 @@
 /-
 Copyright (c) 2026 The PaperLib contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
+Adapted for OWRV by: Shehzad Ahmed
 Adapted from google-deepmind/formal-papers (PaperLib/InformationTheory/KullbackLeibler/JointConvexity.lean @ 91adefe6461210c45db016e24d90cbff62062886).
 -/
 import Mathlib.InformationTheory.KullbackLeibler.DataProcessing

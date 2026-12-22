@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import Mathlib.Order.FixedPoints
 import Mathlib.Data.Finset.Max
 import Mathlib.Basic.Real.Basic

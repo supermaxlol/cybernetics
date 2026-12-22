@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import Mathlib.Data.Set.Lattice.Bounded
 import Mathlib.Data.Set.Lattice.Disjoint
 import Mathlib.Data.Set.Lattice.Image

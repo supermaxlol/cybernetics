@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Shehzad Ahmed. All rights reserved.
+Released under MIT license as described in the file LICENSE.
+Authors: Shehzad Ahmed
+-/
 import Mathlib.Logic.Function.Iterate
 import Mathlib.Logic.Function.Basic
 import Mathlib.Data.Set.Basic
