@@ -1,6 +1,8 @@
 # Third-Party Notices
 
-This repository includes Lean 4 modules adapted from upstream open-source libraries under the Apache License, Version 2.0. All adapted files live under `OpenWorldRecursiveViability/Upstream/`, preserve their original copyright headers, and are verified under Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry` and zero custom axioms.
+This repository includes Lean 4 modules adapted from upstream open-source libraries under the Apache License, Version 2.0. All adapted files live under `OpenWorldRecursiveViability/Upstream/`, keep their upstream copyright and license lines and a link to the exact source file, and are verified under Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry` and zero custom axioms.
+
+Header changes: every adapted file adds the line `Adapted for OWRV by: Shehzad Ahmed`. In 14 files the upstream credit lines also named AI tools, and those names were removed here. Where a tool was the only name on an `Authors:` line, the line now names the upstream project's contributors instead. The complete original credit lines are in the linked upstream files at the pinned commits.
 
 ## 1. `google-deepmind/formal-papers` (`PaperLib`)
 

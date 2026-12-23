@@ -3471,3 +3471,58 @@
 'OWRV.MarkovGameViabilityBridge.isStateDepMDPKernel_detMDPKernel' depends on axioms: [propext,
 'OWRV.MarkovGameViabilityBridge.kern_implies_blackwell_cesaro_safety_one' depends on axioms: [propext,
 'OWRV.MarkovGameViabilityBridge.shapley_saddle_zero_duality_gap' depends on axioms: [propext,
+'RDS.DynamicAllocation.trajectory_stays_viable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.DynamicAllocation.feedbackPolicy_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.IntegratedShip.inspected_watcher_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.IntegratedShip.represented_candidate_survives_inspection' depends on axioms: [propext,
+'OWRV.IntegratedShip.step_installs_reflexive_revision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.IntegratedShip.feedback_policy_safe_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.IntegratedShip.feedback_policy_chooses_best_viability_preserving_decision' depends on axioms: [propext,
+'OWRV.IntegratedShip.forecast_covers_admissible_storm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.IntegratedShip.forecast_reserve_is_conservative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DiscountedRobust.optimalValue_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DiscountedRobust.value_iteration_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.LongRunViability.policy_preserves_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.LongRunViability.policy_safe_at_every_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.LongRunViability.lifetime_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.GenerativeSeed.step_material_is_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.GenerativeSeed.selected_step_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.ExternalizedLedger.recordClaim_appends_history' does not depend on any axioms
+'OWRV.ExternalizedLedger.recordClaim_increments_history' depends on axioms: [propext]
+'OWRV.ExternalizedLedger.recordClaim_is_current' depends on axioms: [propext]
+'OWRV.ExternalizedLedger.reviseSchema_increments_version' does not depend on any axioms
+'OWRV.ExternalizedLedger.reviseSchema_preserves_history' does not depend on any axioms
+'OWRV.ExternalizedLedger.schema_revision_requires_reconsideration' does not depend on any axioms
+'OWRV.MarketMicrostructure.executableLiquidationValue_le_marked' depends on axioms: [propext,
+'OWRV.MarketMicrostructure.offline_has_no_immediate_liquidation' depends on axioms: [propext,
+'OWRV.MarketMicrostructure.buy_order_moves_mark_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.MarketMicrostructure.sell_order_moves_mark_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.MarketMicrostructure.robust_safety_covers_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.MarketMicrostructure.example_executable_reserve_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.MarketDynamics.execution_conserves_cash_plus_funding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.MarketDynamics.executeOrder_preserves_nonnegative_cash_and_room' depends on axioms: [propext,
+'OWRV.MarketDynamics.feedbackPolicy_preserves_forecasted_viability' depends on axioms: [propext,
+'OWRV.MarketDynamics.feedbackPolicy_best_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.MarketDynamics.feedbackPolicy_preserves_actual_viability' depends on axioms: [propext,
+'OWRV.MarketDynamics.feedbackPolicy_next_state_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.MarketDynamics.feedback_trajectory_stays_viable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.MarketDynamics.feedback_trajectory_stays_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.FundCapitalCycle.investor_capital_is_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.FundCapitalCycle.cash_cycle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.FundCapitalCycle.capacity_cycle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.FundCapitalCycle.riskBudget_mono_liquidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.FundCapitalCycle.riskRequirement_remains_affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.FundCapitalCycle.feedbackPolicy_preserves_forecasted_viability' depends on axioms: [propext,
+'OWRV.FundCapitalCycle.feedbackPolicy_preserves_actual_viability' depends on axioms: [propext,
+'OWRV.FundCapitalCycle.feedback_trajectory_stays_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DecentralizedFund.yesWeight_unanimous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DecentralizedFund.funded_plan_costs_fit_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DecentralizedFund.breakEven_plan_treasury_nondecreasing' depends on axioms: [propext,
+'OWRV.DecentralizedFund.actual_event_treasury_nondecreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DecentralizedFund.reserveHeadroom_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DecentralizedFund.feedbackPolicy_preserves_actual_viability' depends on axioms: [propext,
+'OWRV.DecentralizedFund.feedbackPolicy_best_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DecentralizedFund.feedbackPolicy_drawdown_within_headroom' depends on axioms: [propext,
+'OWRV.DecentralizedFund.feedbackPolicy_actual_drawdown_within_headroom' depends on axioms: [propext,
+'OWRV.DecentralizedFund.feedback_trajectory_stays_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OWRV.DecentralizedFund.feedback_trajectory_reserve_above_floor' depends on axioms: [propext,
