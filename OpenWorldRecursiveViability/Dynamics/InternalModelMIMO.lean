@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Shehzad Ahmed
 -/
 import Mathlib
+import OpenWorldRecursiveViability.Dynamics.InternalModelFeedback
 
 /-!
 # Internal model, several inputs: the diagonal two-channel case (item 85 remainder)
@@ -34,6 +35,16 @@ coupled case remains open, as the README says.
 
 **Non-vacuity.** `witness_concrete`: starting errors `3` and `-5`
 under deadbeat gains are both zero after one step.
+
+**Reuse audit.** Imported and applied in-proof:
+`OWRV.InternalModelFeedback.feedback_deadbeat_tracking` (single-channel
+closed-loop deadbeat), composed per channel as
+`two_plant_deadbeat_reused` below: two independent scalar plants, each
+with its own internal-model controller, both track exactly from step
+2. Overlap: single-channel deadbeat is landed and is not reproved;
+the new remainder is only the two-channel diagonal composition and
+the cross-coupling NEGATIVE. The error-path closed form is elementary
+and stated for the diagonal error dynamics, not as a plant result.
 
 **Status: PARTIAL.** Diagonal two-channel case exact as stated;
 general MIMO internal model, coupled plants and robustness under
@@ -82,5 +93,21 @@ after one deadbeat step. -/
 theorem witness_concrete :
     channelError 1 3 1 = 0 ∧ channelError 1 (-5) 1 = 0 :=
   ⟨channel_deadbeat 3 0, channel_deadbeat (-5) 0⟩
+
+/-- Reused single-channel result, composed over two independent
+plants: each plant `x (n+1) = α x n + β u n` with its own deadbeat
+internal-model controller tracks exactly from step 2
+(`OWRV.InternalModelFeedback.feedback_deadbeat_tracking`, applied
+twice here, not reproved). Diagonality is the hypothesis: the plants
+share no state, input or disturbance channel. -/
+theorem two_plant_deadbeat_reused
+    {α₁ β₁ a₁ d₁ x₁ z₁ α₂ β₂ a₂ d₂ x₂ z₂ : ℝ}
+    (hβ₁ : β₁ ≠ 0) (hβ₂ : β₂ ≠ 0) (n : ℕ) (hn : 2 ≤ n) :
+    OWRV.InternalModelFeedback.clErr α₁ β₁ a₁ (-(α₁ + a₁) / β₁)
+        (-(a₁ ^ 2) / β₁) d₁ x₁ z₁ n = 0 ∧
+    OWRV.InternalModelFeedback.clErr α₂ β₂ a₂ (-(α₂ + a₂) / β₂)
+        (-(a₂ ^ 2) / β₂) d₂ x₂ z₂ n = 0 :=
+  ⟨(OWRV.InternalModelFeedback.feedback_deadbeat_tracking hβ₁).1 n hn,
+   (OWRV.InternalModelFeedback.feedback_deadbeat_tracking hβ₂).1 n hn⟩
 
 end OWRV.InternalModelMIMO
