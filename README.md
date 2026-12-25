@@ -1,5 +1,7 @@
 # Cybernetics
 
+This repository was formerly named OpenWorldRecursiveViabilityLib.
+
 ## How can a system keep going while it and its world change?
 
 Imagine a ship sailing across an ocean. The weather changes. The ship wears out. The crew learns, fuel is used, and repairs take money. Every voyage leaves the ship in a different condition for the next one.
@@ -114,5 +116,9 @@ The [empirical research index](EMPIRICAL_INDEX.md) links reports, scripts and da
 - [Reflexive Ontology foundations](ROIE_FOUNDATIONS.md) for changing definitions and rules
 - [Technical README](TECHNICAL_README.md) for the full module guide, build instructions and detailed results
 - [Mathematical paper](paper/README.md) for the formal treatment of infinite horizon survival
+- [Economy repository](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies) for interest-free ownership economies
+- [Formula repository](https://github.com/supermaxlol/endogenous-reproduction-formula) for the reproduction formula
+
+The three repositories are not yet joined by one theorem.
 
 The question connecting these pieces is how a system can keep its capacity to act while renewing its resources and checking whether its understanding still fits the world.

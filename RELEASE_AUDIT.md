@@ -36,6 +36,7 @@
   the same commit as the core expansion, rather than the
   originally planned separate commit; source notices and
   attribution are present. No reviewer invitation has been sent.
+- Present count: 3,528 axiom-audit entries (2,112 original, 1,369 ported, 47 bridge).
 
 ## Pre-freeze snapshot (historical)
 

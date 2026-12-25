@@ -84,11 +84,12 @@ Bellman proof is still needed, as are real-world checks of transitions, rewards,
 The action menu must include hold, maintenance, upgrade, and rollback choices if the policy is
 expected to compare them.
 
-**3,473 axiom-audit entries, 0 `sorryAx`, axioms used: only `propext`, `Classical.choice`, `Quot.sound`**
+**3,528 axiom-audit entries, 0 `sorryAx`, axioms used: only `propext`, `Classical.choice`, `Quot.sound`**
 (see `AXIOM_AUDIT.txt`, produced by `#print axioms` on every
 declaration listed in `OpenWorldRecursiveViability/Audit.lean`;
 the count includes supporting and imported results, not just
-novel theorems).
+novel theorems). The present split is 2,112 original entries.
+It also has 1,369 ported entries. It also has 47 bridge entries.
 
 **Start here (new readers and reviewers):**
 * [`CORE_MAP.md`](CORE_MAP.md) — distills the 690+ file tree down to the **8 core Lean modules**, explains the exact quantifiers and assumptions, and gives a 15-minute verification walkthrough.
@@ -212,7 +213,7 @@ Adaptive (optional-stopping) Bayesian identification and uncountable `[0,1]` wor
 ## What can be claimed (status 2026-12-08)
 
 **Proved or reproduced (statements about the model):**
-1. A coupled five-capacity viability model with 3473 Lean-checked statements, 0 `sorry`, covering worst-case
+1. A coupled five-capacity viability model with 3528 Lean-checked statements, 0 `sorry`, covering worst-case
    necessity in all 32 configurations, probabilistic survival and confidence bounds, information limits, the cost
    of identifying the world, exact capacity kernels at zero income slack, over-adaptation, the
    five-features/five-functions design principle in one model, monotonicity in world features, the energy budget,
@@ -514,7 +515,7 @@ Not proved, or not tested, anywhere in this repository:
 
 ## Classification of results (2026-12-08)
 
-The statement count (3473) measures formalisation, not discovery: it includes supporting lemmas,
+The statement count (3528) measures formalisation, not discovery: it includes supporting lemmas,
 intermediate steps and textbook mathematics. Every module falls into one of four kinds. The assignment
 is the author's judgement and has not been checked against the literature exhaustively; "known" below
 means the mathematics is published, and the contribution is only the Lean proof.
@@ -1066,6 +1067,8 @@ indefinite-viability theorem (`unified_open_world`, `inst_open_world`, `inst_ope
 statements, 0 `sorryAx`; the earlier 1775 lines unchanged).
 On 2026-12-06, 14 further modules (207 statements) closed the remaining theoretical items across Open Questions 1, 4, 5, 6, 7 and 8 and lifted finite-prefix risk bounds to a genuine infinite-horizon probability space: `AdaptiveForever` (anytime two-stage sensing with unaligned changes across indefinitely many changes), `CompositeNoisy` (general Chernoff exponents `s ∈ (0, 1)`, uncountable pre-change dominating envelopes `μ ≤ q`, and noisy stochastic hidden-type inference), `ChernoffLower` (tight Chernoff–Stein converse for batch and arbitrary randomized sequential stopping rules), `AdaptiveIdentify` (optional-stopping Bayesian identification and uncountable `[0, 1]` impossibility / `ε`-net identification), `UpkeepConvexFormula` (exact greedy viability kernel for arbitrary convex non-decreasing upkeep at `η = 0`, plus counterexamples for concave upkeep and convex upkeep with decay), `GrandUnified` (multi-attempt patrol confirmation + Stage-2 Envelope-Mixture-SR and endogenous optimal cap/period design), `InfiniteSurvival` (Ionescu–Tulcea probability measure `trajLaw` on `ℕ → Ω` and the limiting theorem `exists_policy_forall_env_infinite_survival`), `BrakeDelayDiverge` (explicit divergence from impulse, basis and constant starts for all `d ≥ 1, k > kEdge d`), `McMillan` (Karush–McMillan inequality for uniquely decodable codes), `NoisyCapacityGeneral` (non-uniform prior Fano converse and BSC random-coding achievability), `StochasticLimits` (exact `TwoSpeed` EMA stationary variance and `GrowthValue` weak LLN), `WaldUnbounded` (measure-theoretic unbounded Wald's identity and unbounded sequential Watcher limits), `InternalModelFeedback` (closed-loop Francis–Wonham necessity and constructive robust tracking), and `ClassicalKernelBridges` (2×2 and 3×3 Routh–Hurwitz criteria plus direct `Kern` bridges for seven classical systems) (2039 statements, 0 `sorryAx`; the earlier 1832 lines unchanged).
 On 2026-12-08, `InfiniteSurvivalSharp` (18 statements) upgraded the infinite-horizon theorem to a fully history-reactive post-change adversary, added a concrete non-vacuous instance, and sharpened the failure boundaries (vanishing separation, countable `Θ = ℕ` priors, reserve and jump shortfalls, finite binning on `ℕ`) (2057 statements, 0 `sorryAx`; the earlier 2039 lines unchanged). Then 47 modules ported from `google-deepmind/formal-papers` (`PaperLib`) and `TauCetiProject/TauCeti` under Apache-2.0, plus four OWRV bridge modules, were added: the 1,369 ported statements cover measure-theoretic martingales and path laws, Ville/e-process sequential statistics and change-point detection, viability and control-barrier theory, Fenichel slow-manifold theory, Kuramoto continuum locking, and finite Markov-game/Blackwell-optimality theory; the 47 bridge statements connect those results to the `OWRV.*` viability kernels, classical systems, infinite-survival agent, and Markov-game viability world (3473 statements, 0 `sorryAx`; the earlier 2057 lines unchanged). Attribution and the exact source mapping for every ported file are in `THIRD_PARTY_NOTICES.md`.
+
+55 later original entries bring the present total to 3,528.
 
 Experiments:
 

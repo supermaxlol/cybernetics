@@ -20,6 +20,8 @@ are not a count of novel theorems. The next phase is independent
 review and generality assessment, not another theorem-count
 expansion.
 
+Present count: 3,528 axiom-audit entries (2,112 original, 1,369 ported, 47 bridge).
+
 ## Canonical theorem (the one-sentence theory)
 
 > **There exists a single detector schedule \(\pi=(\mathrm{As},Wf)\) such that for

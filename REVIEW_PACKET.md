@@ -25,6 +25,8 @@ passed both workflows on that commit. `expansion-3473` still points to
 `60820eb`. The 3,473 audit rows are not a count of new or novel
 theorems. No reviewer invitation has been sent.
 
+Present count: 3,528 axiom-audit entries (2,112 original, 1,369 ported, 47 bridge).
+
 ## Canonical claim to review
 
 `InfiniteSurvivalSharp.exists_policy_forall_fully_reactive_env_infinite_survival`:
