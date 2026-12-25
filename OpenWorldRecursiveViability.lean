@@ -287,3 +287,4 @@ import OpenWorldRecursiveViability.World.MarketDynamics
 import OpenWorldRecursiveViability.World.FundCapitalCycle
 import OpenWorldRecursiveViability.World.DecentralizedFund
 import OpenWorldRecursiveViability.Audit
+import OpenWorldRecursiveViability.Dynamics.InternalModelMIMO
